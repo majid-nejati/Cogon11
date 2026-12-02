@@ -4,4 +4,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+reports/
+data/documents_synth.jsonl
+data/gold_sim.csv
 .env
