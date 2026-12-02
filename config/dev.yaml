@@ -1,5 +1,4 @@
-app:
-  environment: development
-
-logging:
-  level: DEBUG
+extends: base.yaml
+database_url: "postgresql://cogobs:cogobs@localhost:5432/cogobs"
+storage_root: "./.storage"
+synthetic_only: true
